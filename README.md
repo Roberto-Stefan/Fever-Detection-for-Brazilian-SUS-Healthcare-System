@@ -218,7 +218,7 @@ Fields involved:
 
 # Author
 
-Roberto Leonel Stefan  
+Roberto L. Stefan  
 Electrical Engineering Student
 
 ---
@@ -295,5 +295,5 @@ README.md
 
 # Autor
 
-Roberto Leonel Stefan  
+Roberto L. Stefan  
 Estudante de Engenharia Elétrica
