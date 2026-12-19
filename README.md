@@ -219,7 +219,7 @@ Fields involved:
 # Author
 
 Roberto L. Stefan  
-Electrical Engineering Student
+Electrical Engineering 
 
 ---
 
@@ -296,4 +296,4 @@ README.md
 # Autor
 
 Roberto L. Stefan  
-Estudante de Engenharia Elétrica
+Engenheiro Eletricista
