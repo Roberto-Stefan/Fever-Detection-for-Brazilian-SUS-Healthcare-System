@@ -43,7 +43,7 @@ Watch the system operating in the video below:
 
 Assista ao sistema em funcionamento no vídeo abaixo:
 
-https://www.youtube.com/watch?v=-At-b64NuDQ&t=55s
+https://youtu.be/R9E7PFx6SlY
 
 ---
 
